@@ -6,4 +6,16 @@ html
         link(rel="stylesheet", href="/css/style.css")
     body
         h1 Update Custom Object Form
+        .form-wrapper
+            form(action="/update-cobj" method="POST")
+                label(for="species") Pet's species
+                input#species(type="text" name="species" required)
+
+                label(for="name") Pet's name
+                input#name(type="text" name="name" required)
+
+                label(for="dateOfBirth") Date of birth
+                input#dateOfBirth(type="date" name="dateOfBirth" required)
+
+                input(type="submit" value="Create CRM record")
         a(href="/") Return to the homepage

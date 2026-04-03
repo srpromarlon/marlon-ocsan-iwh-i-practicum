@@ -5,17 +5,19 @@ html
         meta(name="viewport" content="width=device-width, initial-scale=1")
         link(rel="stylesheet", href="/css/style.css")
     body
-        h1 Update Custom Object Form
-        .form-wrapper
-            form(action="/update-cobj" method="POST")
-                label(for="species") Pet's species
-                input#species(type="text" name="species" required)
+        main.page-shell
+            .form-wrapper
+                h1 Update Custom Object Form
+                p.form-intro Add your pet's details below to create a new CRM record.
+                form(action="/update-cobj" method="POST")
+                    label(for="species") Pet's species
+                    input#species(type="text" name="species" placeholder="Dog" required)
 
-                label(for="name") Pet's name
-                input#name(type="text" name="name" required)
+                    label(for="name") Pet's name
+                    input#name(type="text" name="name" placeholder="Milo" required)
 
-                label(for="dateOfBirth") Date of birth
-                input#dateOfBirth(type="date" name="dateOfBirth" required)
+                    label(for="dateOfBirth") Date of birth
+                    input#dateOfBirth(type="date" name="dateOfBirth" required)
 
-                input(type="submit" value="Create CRM record")
-        a(href="/") Return to the homepage
+                    input(type="submit" value="Create CRM record")
+                a.form-link(href="/") Return to the homepage

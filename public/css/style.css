@@ -4,10 +4,17 @@ body, * {
     font-family: 'Roboto', sans-serif;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #ffffff;
+    color: #111111;
 }
 
 h1 {
-    margin: 1rem;
+    margin: 0 0 0.75rem;
 }
 
 .cards {
@@ -32,12 +39,22 @@ h1 {
 
 .form-wrapper {
     font-size: 18px;
-    max-width: 768px;
+    max-width: 640px;
     margin: 2rem auto;
     padding: 2rem;
-    border: solid 1px lightgrey;
-    border-radius: 15px;
-    box-shadow: 3px 2px 6px lightgrey;
+    border: 1px solid #d9d9d9;
+    border-radius: 12px;
+    box-shadow: none;
+    background-color: #fff;
+}
+
+.page-shell {
+    padding: 3rem 1.25rem;
+}
+
+.form-intro {
+    margin-bottom: 1.5rem;
+    color: #4a4a4a;
 }
 
 label, input {
@@ -46,13 +63,50 @@ label, input {
     font-size: inherit;
 }
 
-input[type="text"] {
-    padding: .25rem;
+label {
+    margin-top: 1rem;
+    margin-bottom: 0.35rem;
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+    outline: 2px solid #111111;
+    outline-offset: 1px;
 }
 
 input[type="submit"] {
-    background-color: lightgrey;
+    background-color: #111111;
+    color: #fff;
     border: none;
-    padding: .375rem 1rem;
-    margin-top: 10px;
+    padding: 0.8rem 1rem;
+    margin-top: 1.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #333333;
+}
+
+.form-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #111111;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-link:hover {
+    text-decoration: underline;
 }

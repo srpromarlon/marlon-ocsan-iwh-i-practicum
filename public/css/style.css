@@ -110,3 +110,56 @@ input[type="submit"]:hover {
 .form-link:hover {
     text-decoration: underline;
 }
+
+.page-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #111111;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.page-link:hover {
+    text-decoration: underline;
+}
+
+.table-wrapper {
+    max-width: 960px;
+    margin: 2rem auto;
+}
+
+.table-scroll {
+    overflow-x: auto;
+    border: 1px solid #d9d9d9;
+    border-radius: 12px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.data-table th {
+    background: #111111;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.empty-state {
+    color: #4a4a4a;
+    border: 1px solid #d9d9d9;
+    border-radius: 12px;
+    padding: 1rem;
+}

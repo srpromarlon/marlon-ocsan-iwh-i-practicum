@@ -1,0 +1,25 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        main.page-shell
+            .table-wrapper
+                a.page-link(href="/update-cobj") Add to this table
+                h1 My Pet Names
+                if data.length
+                    .table-scroll
+                        table.data-table
+                            thead
+                                tr
+                                    each column in columns
+                                        th= column.label
+                            tbody
+                                each record in data
+                                    tr
+                                        each column in columns
+                                            td= record.properties[column.name] || '-'
+                else
+                    p.empty-state No records found yet.
